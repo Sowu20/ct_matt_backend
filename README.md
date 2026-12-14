@@ -61,7 +61,12 @@ Le serveur écoute par défaut sur `http://localhost:3000`.
 
 ## Documentation Swagger
 
-Une fois le serveur démarré :
+Instance déployée :
+
+- [Interface Swagger](https://ct-matt-backend.onrender.com/api-docs)
+- [Spécification JSON](https://ct-matt-backend.onrender.com/api-docs.json)
+
+En local, après le démarrage du serveur :
 
 - Interface Swagger : `http://localhost:3000/api-docs`
 - Spécification JSON : `http://localhost:3000/api-docs.json`
